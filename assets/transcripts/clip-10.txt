@@ -1,0 +1,16 @@
+# Transcript 10
+
+Source: AQPHKdkJ1T9v_iNHKk9CbcQh6YhPrJ7aqxByGDP76alwzWVUtdmQ3Tf5DHZy5OSGASX4ge-F-H5JOvUnyCuiybBJoqxBPNmqpfGZeHg.mp4
+Language detected: en (confidence 1.00)
+
+[00:00:00–00:00:03] If you keep crashing in GTA 6, it's not your driving, it's the camera.
+[00:00:03–00:00:07] Because Rockstar ships it on default, and most people never touch this menu.
+[00:00:07–00:00:08] Pause, go to Settings, then Camera.
+[00:00:08–00:00:13] Under Land and Water Vehicles, set Height to High, so you sit higher and actually see the road ahead.
+[00:00:13–00:00:17] Then set Follow Delay to Zero, so the camera stops lagging behind when you turn.
+[00:00:17–00:00:20] Scroll down to Cinematic, and drag Vehicle Crash Frequency all the way down,
+[00:00:20–00:00:23] so it stops cutting to slow motion every time you clip a car.
+[00:00:23–00:00:28] On PS5, open Controller and turn off Adaptive Speed Limiter if the resistance on R2 annoys you,
+[00:00:28–00:00:30] and driving feels way smoother.
+[00:00:30–00:00:32] Rockstar put all of this in the menu and never tells you,
+[00:00:32–00:00:36] so send this to the friend who can't drive in GTA 6 and follow for more tips.
