@@ -1,0 +1,297 @@
+[
+  {
+    "pin_id": "standout-vehicle-006",
+    "guide_title": "Nancy's cell-tower mystery and free Crawler",
+    "description": "The existing map pin marks Nancy's Crawler. Its linked story starts at the Manifest Canyon cell-tower hut and ends at a separate garage on the shore northeast of Grayson.",
+    "area": "Moreau shore northeast of Grayson",
+    "region": "Lummox County (guide sources)",
+    "trigger": "Reported available in story free roam from Chapter 1. Visit the Manifest Canyon cell tower once; the hut is locked and a woman warns you away. Return after at least two in-game days. If it is still locked, allow another day to pass.",
+    "access": "At the return visit, read the computer in the opened tower hut for code 6156. At the separate lock-up beside a small house on the shore northeast of Grayson, enter 6156 at the garage keypad. The first tower visit is south of Grayson in Manifest Canyon; the car is farther north toward Moreau.",
+    "reward": "A white 1982 Canis Crawler in the lock-up. The adjacent house contains Nancy Buchanan's body and a recording. The tower visit also has a collectible card nearby and a parachute at the mast top.",
+    "mode_build": "Story mode, free roam. Sources describe PS5/Xbox controls in places but do not identify a game build. Character availability is reported from Chapter 1; not independently replayed in this audit.",
+    "position_note": "The Crawler point is inherited from Open GTA 6 Map data. That record labels its region 'keys', while two walkthroughs place Moreau in Lummox County. Treat the inherited point as approximate until its driveway is checked in-game.",
+    "confidence": "Corroborated by two walkthroughs and a gameplay clip; not independently replayed in this audit.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://gtabay.com/en/guides/how-to-get-nancys-crawler-gta-6",
+      "https://gtascoop.com/guides/gta-6-cell-tower-code/",
+      "https://www.youtube.com/watch?v=vDfppwyk524",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "standout-vehicle-049",
+    "guide_title": "Andrew Node's Thrax and the No Flusher trail",
+    "description": "This existing pin marks Andrew Node's custom Truffade Thrax on Starfish Island. The unlock trail begins with WAiNK It scans of No Flusher toilet tags around Vice Beach.",
+    "area": "Andrew Node's residence, Starfish Island, Vice City",
+    "region": "Vice City",
+    "trigger": "Chapter 3, after Cal introduces the No Flusher marks. Scan 10 of the 15 Vice Beach pavement tags with WAiNK It and answer yes to the first group-chat prompt. After the tenth scan, continue the chat and wait for the separate NF HQ invitation.",
+    "access": "At NF HQ, read the note beside the garage keypad and flip it over for 8554013; enter it there, then inspect the laptop/board for Andrew Node's address. Reach the south side of Starfish Island (a boat is an easy approach), follow Sabal Circle to the mansion garage, and deal with the guards before driving out.",
+    "reward": "Andrew Node's custom Truffade Thrax is unlocked with security disabled and no tracker after the intended clue route. Taking it costs nothing; registering it as a personal vehicle costs $70,000 at Pay 'n' Spray and needs garage space. Do not confuse the side-quest car with Randy's standard Thrax.",
+    "mode_build": "Story mode. The intended No Flusher route is reported to unlock in Chapter 3. A phone/garage shortcut was reported patched on Dec. 8, 2026; use the story clue route. No build number is stated.",
+    "position_note": "Existing Open GTA 6 Map point for the custom vehicle at Andrew Node's Starfish Island residence. Guides place the garage off Sabal Circle on the south side; exact garage-door placement is not independently checked here.",
+    "confidence": "Route and $70,000 registration cost corroborated by PC Gamer and Games.GG; Chapter 3 gating and code are also covered by GTA6Walk. Not replayed in this audit.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+      "https://games.gg/grand-theft-auto-vi/guides/how-to-get-truffade-andrew-nodes-thrax-legit-gta-6/",
+      "https://gta6walk.com/guides/andrew-nodes-thrax/",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "easter-egg-068",
+    "guide_title": "Frampton Islands bunker (code 3612)",
+    "description": "An island bunker with a keypad opens with 3612. The door's exact position has not been published in the reviewed guides, so this existing map point must be treated as an island-area marker, not a door coordinate.",
+    "area": "Frampton Islands, offshore from northeastern Lummox County",
+    "region": "Lummox County; island-group location only",
+    "trigger": "No mission, chapter, or protagonist requirement is established by the reviewed sources. Finish The Final Flush to see the reported post-mission change in the bodies at the bottom.",
+    "access": "Reach the Frampton Islands by boat or helicopter. Search the eastern island's hillside for a green metal door and keypad; enter 3612 and use a flashlight for the dark stairway. Guides place the island group off the far northeastern coast, but none gives an exact door coordinate.",
+    "reward": "No cash, weapon, or trophy is reported. After The Final Flush, guides report three bodies at the bottom (Dr. Merle, the protagonist used for the mission, and an unidentified man); this is an observed scene, not a Rockstar-confirmed clone explanation.",
+    "mode_build": "Story mode, free roam according to the guides. Platform and game build are not identified.",
+    "position_note": "Approximate island-group marker only. Do not navigate to the inherited coordinates as if they mark the bunker door. One guide describes how to search the island; another explicitly says it has no exact pin.",
+    "confidence": "Code and broad island location corroborated by VGC and GTA Scoop. Bunker-to-Final-Flush interpretation remains an in-game observation; clone theory is unconfirmed.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "https://gtascoop.com/guides/gta-6-frampton-island-bunker-code/",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "easter-egg-039",
+    "guide_title": "Scarface scene at the Sunlite Motel",
+    "description": "Trigger a short street scene around the Sunlite Motel on Ocean Beach, then return upstairs to the newly opened room. The bathroom contains the clearest Scarface reference.",
+    "area": "Sunlite Motel, Shore Drive, Ocean Beach, Vice City",
+    "region": "Vice City",
+    "trigger": "Free roam around midday. Published timing differs: GTA BOOM reports noon–2 p.m. with Jason alone; GTA6VCity reports noon–1 p.m. and says either protagonist works. If it fails, clear the curb, leave the immediate area, and retry shortly after noon.",
+    "access": "Go upstairs from the stairs beside Bobby Hurricane's red patio awning and outdoor tables. Try the first door on the right by the glass-block window, walk to the far end of the exterior walkway, descend the back stairs, and approach the tables. After the red convertible leaves and the scene ends, return to the same door.",
+    "reward": "The room contains the Little Friend W-10 compact SMG (listed in the sidearm slot by the cited guides), plus optional cash, a Moreland 850 shotgun, and two half-bricks of cocaine. The weapon is on the floor just inside the door.",
+    "mode_build": "Story mode, free roam. Character and exact time trigger are conflicting across walkthroughs. No source reports a build number.",
+    "position_note": "Existing community map pins mark the motel and weapon room very close together; use the motel landmark, not the pin centroid, to find the upstairs door.",
+    "confidence": "Hands-on walkthrough and a second independent walkthrough agree on the motel, route, scene, and weapon; timing/character requirement remains unresolved.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00/",
+      "https://gta6vcity.com/en/guides/gta6-scarface-easter-egg/",
+      "https://solucemode.com/en/guides/gta-6-scarface-room-little-friend-w10/",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "unique-weapon-011",
+    "guide_title": "Little Friend W-10 pickup",
+    "description": "A linked reward pin for the Scarface motel sequence. Pick the weapon up from the floor just inside the room after the street event opens it.",
+    "area": "Second-floor room, Sunlite Motel, Ocean Beach",
+    "region": "Vice City",
+    "trigger": "Complete the midday motel loop and return after the red convertible scene. The timing/character reports differ; see the linked Scarface scene pin.",
+    "access": "Enter the newly opened first upstairs door on the right beside the glass-block window. Check the floor immediately inside, then verify the weapon name in the wheel before leaving.",
+    "reward": "Little Friend W-10 compact SMG; optional room loot is described in the linked motel-scene guide.",
+    "mode_build": "Story mode. Platform/build not stated by the guides.",
+    "position_note": "Existing community map weapon point; the pickup is inside the upstairs motel room, not outdoors at the map icon.",
+    "confidence": "Corroborated by two independent walkthroughs; not directly replayed in this audit.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00/",
+      "https://gta6vcity.com/en/guides/gta6-scarface-easter-egg/",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "standout-vehicle-018",
+    "guide_title": "Red Apple Orchard garage (code 360782)",
+    "description": "This map pin is already in the base dataset as a vehicle at Red Apple Orchard. Independent guides locate a coded garage at the farm, but the model name in the base data conflicts with the guides.",
+    "area": "Father Scrumpy's Red Apple Orchard, west of Manifest Canyon, northeast of Port Gellhorn, Kelly County",
+    "region": "Kelly County (guide sources)",
+    "trigger": "No mission requirement is reported. Read the ManlyGaze issue 36 cover in the big red barn's loft for the in-game clue (July 1982), or enter the reported fixed code directly.",
+    "access": "At the large red barn, climb the blue tractor and roof edge to the loft opening; pick up the magazine beside a barrel. Return to the small garage/outbuilding and enter 360782 at the keypad beside the white roll-up door.",
+    "reward": "A red-and-cream Declasse pickup. Shacknews and GTA Scoop call it the Applesauce Bobcat; the current Open GTA 6 Map pin calls its vehicle a Red Apple Orchard Rancher. RareThief reports registration costs $14,750, so distinguish the unlocked vehicle from the cost to register it.",
+    "mode_build": "Story mode, free roam. No chapter, protagonist, or build requirement was established by the reviewed guides.",
+    "position_note": "The existing map point is inherited from Open GTA 6 Map and describes a vehicle in the orchard garage; use it as the orchard/vehicle area, not a surveyed keypad coordinate. Vehicle naming conflict is unresolved.",
+    "confidence": "Code, clue, and garage reward corroborated by Shacknews, GTA Scoop, and RareThief. Vehicle model naming and registration cost conflict across data sources; do not rename the base pin until rechecked in-game.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://canary.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+      "https://gtascoop.com/guides/gta-6-red-apple-orchard-garage-code/",
+      "https://maps.gta6.rarethief.com/m/76kz3n/declasse-applesauce-bobcat-red-apple-orchard-garage",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "weapon-spawn-050",
+    "guide_title": "Black Eagle Import Kalinga .50 safe",
+    "description": "Enter the Black Eagle warehouse office, then open the safe for the unique Kalinga .50 pistol. Keep the leading zero in the safe code.",
+    "area": "Black Eagle warehouse, Balsero, west Vice City",
+    "region": "Vice City",
+    "trigger": "A code and story-gate check are not fully settled. The reviewed route uses the shooting-target digits for the office and an office-computer clue for the safe.",
+    "access": "Enter the small doorway by the loading shutter, follow the yellow-railed walkway, and key 789987 at the office. Inside, enter 031462 at the safe keypad; keep the initial zero.",
+    "reward": "Black Eagle Import Kalinga .50 pistol from the safe. The warehouse also has a separate M306 TMR rifle pickup; use its separate map pin for access notes.",
+    "mode_build": "Story mode. One guide says Lucia can access the rear weapon case; earliest chapter and game build are not confirmed by the reviewed sources.",
+    "position_note": "Existing weapon pickup point inherited from Open GTA 6 Map. It is inside the warehouse office safe, not the exterior warehouse entrance.",
+    "confidence": "Codes and reward corroborated by a sourced guide and a gameplay walkthrough. A secondary guide flags the chapter gate as unconfirmed.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://gamerhour.net/guides/how-to-get-desert-eagle-50-pistol-in-gta-6/",
+      "https://leonidaplayers.com/guides/gta-6-black-eagle-warehouse-codes-789987-031462-kalinga-m306",
+      "https://www.youtube.com/watch?v=GaLczoiK0Nc",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "weapon-spawn-020",
+    "guide_title": "Black Eagle Import M306 TMR rifle",
+    "description": "The unique M306 TMR is in a caged back-storage room at the Black Eagle warehouse. The published methods conflict on how to get behind the boxes.",
+    "area": "Back storage, Black Eagle warehouse, Balsero, west Vice City",
+    "region": "Vice City",
+    "trigger": "No specific mission gate or build is confirmed. One walkthrough describes Lucia squeezing through a gap behind boxes; other map notes and footage describe moving pallets with a forklift.",
+    "access": "Enter the warehouse from the small doorway beside the loading shutter. Reach the room with the forklift and cage. The forklift method is in the base map data; a separate guide reports a Lucia-only gap but says its exact position is unknown. Treat the route as unresolved until checked in-game.",
+    "reward": "Black Eagle Import M306 TMR marksman rifle in a weapon case. The nearby office/safe holds a separate Kalinga .50 pistol; use its separate map pin for codes.",
+    "mode_build": "Story mode. Source identifies Lucia for the squeeze-through route. Platform/build not stated.",
+    "position_note": "Existing community map point in the rear warehouse area; do not interpret the point as the exact cage entrance.",
+    "confidence": "Weapon location corroborated by the gameplay walkthrough and a second guide; access method is disputed/unresolved.",
+    "last_checked": "2026-12-14",
+    "source_urls": [
+      "https://gamerhour.net/guides/how-to-get-desert-eagle-50-pistol-in-gta-6/",
+      "https://leonidaplayers.com/guides/gta-6-black-eagle-warehouse-codes-789987-031462-kalinga-m306",
+      "https://www.youtube.com/watch?v=GaLczoiK0Nc",
+      "https://github.com/fbritoferreira/gta6"
+    ]
+  },
+  {
+    "pin_id": "safe-015",
+    "guide_title": "Kingpin Bowling office safe (code 0300)",
+    "description": "The office safe at Kingpin Bowling opens with the fixed code 0300. It is one of the valuables in the Kolt & Associates operation, alongside the Gutterball Moreland 850 shotgun and Crowex Octane 'Orca' watch.",
+    "area": "Kingpin Bowling, Port Gellhorn",
+    "region": "Port Gellhorn",
+    "trigger": "Kingpin Bowling is reported as a Chapter 2 gang operation. If you arrive before it is active, check the map again after story progress. The safe is in the small staff office on the eastern side of the bowling alley.",
+    "access": "Enter the staff-only area at the back of the bowling alley, turn left into the small office and enter 0300. The code is fixed; you do not need to visit its clue first. To find the clue in-world, go to Brooks Boatworks in northwest Port Gellhorn, climb the exterior stairs of the small building on the northeast side of the compound, and read the map on the office wall beside the whiteboard. It includes the bowling alley code.",
+    "reward": "The safe contains about $3,400 according to PC Gamer. For the Let's Go Bowling trophy, also pick up the Crowex Octane 'Orca' watch from the southeast office area and the Gutterball Moreland 850 shotgun from its case on the pool table; Push Square says all three valuables count and can be collected across visits.",
+    "mode_build": "Story mode. Kingpin Bowling is reported to unlock in Chapter 2. Source guides do not state a game build.",
+    "position_note": "Uses the existing safe-015 map location at the Kingpin Bowling office. The location is indoors; the map marker identifies the building, not the safe door itself.",
+    "confidence": "Code and Brooks Boatworks clue route corroborated by PC Gamer, GamesRadar and VGC. Chapter 2 access and the three trophy valuables are also documented by Push Square. Cash amount is an approximate reported value; this audit did not independently replay it.",
+    "last_checked": "2026-12-22",
+    "source_urls": [
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/",
+      "https://www.videogameschronicle.com/guide/how-to-open-the-gta-6-kingpin-bowling-alley-safe/",
+      "https://www.pushsquare.com/guides/gta-6-lets-go-bowling-trophy-walkthrough",
+      "https://www.youtube.com/watch?v=nr4eHirff70"
+    ]
+  },
+  {
+    "pin_id": "waink-curiosity-063",
+    "guide_title": "Peewees Chicken Challenge: scan four WAiNK billboards",
+    "description": "Grassrivers billboard near Richardson Hunting Supplies; community feed labels this Mariana County.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "East of Richardson Hunting Supplies near North Mariana County. Scan the west-facing pink ad with WAiNK.",
+    "reward": "No separate item is reported for this billboard. It is one of four WAiNK scans; after all four, collect the Mr Enigma x Peewees cap and T-shirt at the Belville restaurant.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/"
+    ]
+  },
+  {
+    "pin_id": "waink-curiosity-062",
+    "guide_title": "Peewees Chicken Challenge: scan four WAiNK billboards",
+    "description": "Balsero billboard by the highway ramp; community feed labels this Vice-Dale County.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "Northwest of Ron Stop’n’Snack, just south of the ramp. Scan from the west.",
+    "reward": "No separate item is reported for this billboard. It is one of four WAiNK scans; after all four, collect the Mr Enigma x Peewees cap and T-shirt at the Belville restaurant.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/"
+    ]
+  },
+  {
+    "pin_id": "waink-curiosity-065",
+    "guide_title": "Peewees Chicken Challenge: scan four WAiNK billboards",
+    "description": "Waning Sands billboard by Mount Hailes Club; community feed labels this Leonard County.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "Near the club’s northwest corner. Scan from the north.",
+    "reward": "No separate item is reported for this billboard. It is one of four WAiNK scans; after all four, collect the Mr Enigma x Peewees cap and T-shirt at the Belville restaurant.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/"
+    ]
+  },
+  {
+    "pin_id": "waink-curiosity-064",
+    "guide_title": "Peewees Chicken Challenge: scan four WAiNK billboards",
+    "description": "Mount Kalaga approach billboard southeast of Grayson; community feed labels this Lummox County.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "West side of the highway between Animal Crackers – Grayson and the Mount Kalaga cycling-trail organizer. Scan from the north.",
+    "reward": "No separate item is reported for this billboard. It is one of four WAiNK scans; after all four, collect the Mr Enigma x Peewees cap and T-shirt at the Belville restaurant.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/"
+    ]
+  },
+  {
+    "pin_id": "easter-egg-171",
+    "guide_title": "Peewees Chicken Challenge: scan four WAiNK billboards",
+    "description": "Belville Peewees reward area for the four-board Chicken Challenge.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "After four scans, talk to the manager at the left end of the Belville counter and choose Collect Prize.",
+    "reward": "Mr Enigma x Peewees cap and T-shirt for Jason and Lucia.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/"
+    ]
+  },
+  {
+    "pin_id": "side-mission-042",
+    "guide_title": "Gellhorn’s Missing Tourists: find all three bodies",
+    "description": "Missing Persons poster at Linda’s office in the Starlet Motel; other posters may start the same trail.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "Inspect and zoom in on a poster, then check the photo shed north-east of Moses’ shop.",
+    "reward": "Three reported bodies reveal the Return to the Trophy Room follow-up marker.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://allthings.how/gta-6-gellhorns-missing-tourists/",
+      "https://www.youtube.com/watch?v=amCW1LNOU68",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/"
+    ]
+  },
+  {
+    "pin_id": "random-event-922",
+    "guide_title": "Gellhorn’s Missing Tourists: find all three bodies",
+    "description": "Abandoned curved-roof photo shed near Moses’ shop; inspect the three locker photos here.",
+    "area": "Port Gellhorn / Leonida; see landmark description",
+    "trigger": "Follow the linked guide and use the in-game prompt to confirm the interaction.",
+    "access": "Crawl through the north/back opening, pass the red-lit room and curtain, then inspect the first three green lockers. The three body interactions are not separate verified map pins in the current feed.",
+    "reward": "Three reported bodies reveal the Return to the Trophy Room follow-up marker.",
+    "mode_build": "Story mode; no guide states a game build number.",
+    "position_note": "Community map coordinate, not personally replayed. Peewees board county labels differ from the landmark regions in VICE’s walkthrough.",
+    "confidence": "Guide landmarks are corroborated by published walkthroughs; community map coordinates have not been independently replayed.",
+    "last_checked": "2026-12-27",
+    "source_urls": [
+      "https://allthings.how/gta-6-gellhorns-missing-tourists/",
+      "https://www.youtube.com/watch?v=amCW1LNOU68",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/"
+    ]
+  }
+]
