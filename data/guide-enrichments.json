@@ -349,4 +349,18 @@
     "confidence": "Single detailed VICE walkthrough; not reproduced here. Treat as patch-sensitive and stop if bag value drops.",
     "last_checked": "2026-12-29",
     "source_urls": ["https://www.vice.com/en/article/gta-6-money-glitch-yasmani-roof/"]
+  },
+  {
+    "pin_id": "random-event-692",
+    "guide_title": "Camilo’s trunk challenge: catch the livestream getaway",
+    "description": "Reported random encounter area for Camilo's livestream trunk challenge near Vice Beach / Ocean Beach.",
+    "area": "Vice City, Vice Beach / Ocean Beach",
+    "trigger": "Steal a parked car with a trunk and drive; the encounter is random and may not trigger on the first vehicle.",
+    "access": "If possible, let the trunk open by itself. Reports disagree about whether opening it manually continues or cuts short the encounter.",
+    "reward": "No cash reward or confirmed unlock reported; a viewer alert can create a wanted chase.",
+    "mode_build": "Story mode; random encounter behavior may vary.",
+    "position_note": "Community-map area pin only; not a guaranteed spawn coordinate.",
+    "confidence": "GTA6 Life and community guides describe the event; GTA Jim supplies an area pin. Exact trigger remains reported, not guaranteed.",
+    "last_checked": "2026-12-29",
+    "source_urls": ["https://gta6-life.com/en/guides/gta-6-trunk-challenge-streamer/", "https://gtawiki.online/tips/camilo-the-trunk-streamer-in-ocean-beach", "https://gtajim.com/locations/place/random-event-692/"]
   }]
