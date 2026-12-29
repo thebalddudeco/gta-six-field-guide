@@ -293,5 +293,60 @@
       "https://www.youtube.com/watch?v=amCW1LNOU68",
       "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/"
     ]
-  }
-]
+  },
+  {
+    "pin_id": "landmark-021",
+    "guide_title": "Dodos Rising: the orca, chimp, fracking site, and dodo",
+    "description": "Vice City Oceanarium protest; register here to start Sisters of the Sea.",
+    "area": "Catalan Key, Vice City",
+    "trigger": "Talk to a protester and choose Give Details; wait for Rosebud's text.",
+    "access": "The first two Dodos Rising missions can be done in either order; complete both before Twin Flames.",
+    "reward": "No immediate payout for Sisters of the Sea. Rosebud's Crystal can be kept and sold at a pawn shop.",
+    "mode_build": "Story mode; waits and character markers may vary by save.",
+    "position_note": "Map pin is the Oceanarium landmark and protest start area, not the later truck drop-off.",
+    "confidence": "Rare Thief published a detailed first-hand walkthrough on 2026-12-27; this entry has not been replayed independently.",
+    "last_checked": "2026-12-29",
+    "source_urls": ["https://rarethief.com/gta-vi-dodos-rising-guide/"]
+  },
+  {
+    "pin_id": "random-event-022",
+    "guide_title": "The Swamp Witch: return to Cottonmouth Lake",
+    "description": "Community map pin for the Swamp Witch encounter area on Longneck Trail by Cottonmouth Lake.",
+    "area": "Grassrivers, east shore of Cottonmouth Lake",
+    "trigger": "Approach the lakeshore and speak with the woman; return after a few in-game days for later encounters.",
+    "access": "Drive Longneck Trail north with the lake on the left; look by the electric poles. Night audio may make the howling easier to hear.",
+    "reward": "No mission payout or permanent upgrade reported. Drinking the offered swamp water reportedly costs health; refusing avoids that loss.",
+    "mode_build": "Story mode; exact wait interval not established.",
+    "position_note": "Community map area pin; the roadside poles and shore are the reported landmarks, not a verified exact interaction coordinate.",
+    "confidence": "Three-visit sequence and landmarks described by Bloxodes and GameRant coverage; not independently replayed here.",
+    "last_checked": "2026-12-29",
+    "source_urls": ["https://bloxodes.com/articles/gta-6-swamp-witch-location", "https://tech.yahoo.com/gaming/articles/swamp-witch-location-gta-6-183900101.html"]
+  },
+  {
+    "pin_id": "easter-egg-147",
+    "guide_title": "Robot graveyard beneath the orange container",
+    "description": "Nearby community-map marker named Sex Robots (shipping container); reported Schlott Construction pit is in this area.",
+    "area": "Buckskin Swamp, West Vice-Dale County",
+    "trigger": "Move the ordinary orange container covering the pit with a construction vehicle.",
+    "access": "Look at the Schlott Construction riverbank worksite directly north of West Vice-Dale County Pay 'n' Spray. Reports name an excavator or crawler crane.",
+    "reward": "No payout, collectible, or mission reward established; one robot reportedly speaks before powering down.",
+    "mode_build": "Story mode; no chapter, time, or platform trigger verified.",
+    "position_note": "Pin is an area lead; not a verified container interaction point. Do not mistake a yellow SCOOP container for the reported orange container.",
+    "confidence": "Repeated player reports and captured clips are summarized by ViceCity.fyi; exact trigger has not been independently confirmed on every platform or update.",
+    "last_checked": "2026-12-29",
+    "source_urls": ["https://vicecity.fyi/gta-6-secrets-easter-eggs/robot-graveyard-under-the-container", "https://www.magicgameworld.com/gta-6-how-to-uncover-the-robot-graveyard-at-schlott-construction-in-buckskin-swamp/"]
+  },
+  {
+    "pin_id": "fence-013",
+    "guide_title": "Yasmani rooftop stash loop: reported ladder method",
+    "description": "Yasmani's Little Cuba fence shop; a reported stash-bag loop uses the shop roof ladder.",
+    "area": "Little Cuba, Vice City",
+    "trigger": "Chapter 3 or later, with Yasmani unlocked as a fence and a stash bag filled with valuables.",
+    "access": "Use a vehicle to reach the roof, then perform the reported ladder pickup/drop duplication before selling to Yasmani.",
+    "reward": "Reported sale totals vary. VICE claims a repeated payout after setup, but this is not a guaranteed or verified rate.",
+    "mode_build": "Story mode; exploit status can change with updates.",
+    "position_note": "Shop pin; roof ladder access point is not separately mapped.",
+    "confidence": "Single detailed VICE walkthrough; not reproduced here. Treat as patch-sensitive and stop if bag value drops.",
+    "last_checked": "2026-12-29",
+    "source_urls": ["https://www.vice.com/en/article/gta-6-money-glitch-yasmani-roof/"]
+  }]
