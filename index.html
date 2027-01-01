@@ -762,7 +762,27 @@ body.night-mode .route-pin-actions button .gm-ui-icon{width:40px!important;heigh
 body.night-mode .route-pin-actions button>span:not(.gm-ui-icon){display:block!important;width:100%!important;color:#e8eaed!important;font-size:12px!important;line-height:16px!important;text-align:center!important}
 body.night-mode .route-pin-actions button:hover .gm-ui-icon{background:#4a2a33!important;border-color:#F36A78!important}
 body.night-mode #labelPinHome{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:48px!important;padding:0 18px!important;border:1px solid #3b4859!important;border-radius:24px!important;background:#202c3b!important;color:#e8eaed!important;line-height:1.2!important}
-body.night-mode #labelPinHome .gm-ui-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#F36A78!important;font-size:21px!important;line-height:1!important}</style>
+body.night-mode #labelPinHome .gm-ui-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#F36A78!important;font-size:21px!important;line-height:1!important}
+/* Night mode uses the GTA coral and warm yellow accents with readable contrast. */
+body.night-mode .pin-detail-head .eyebrow{color:#F36A78!important}
+body.night-mode .route-endpoint-stack .route-picker label{color:#f1f3f4!important}
+body.night-mode .route-endpoint-stack .route-picker:focus-within input{outline-color:#F36A78!important}
+body.night-mode .route-endpoint-connector{display:none!important}
+body.night-mode .route-endpoint-stack .route-picker{position:relative!important;padding-left:30px!important}
+body.night-mode .route-endpoint-stack #routeFromPicker::before,body.night-mode .route-endpoint-stack #routeToPicker::before{content:"";position:absolute;left:11px;top:9px;width:8px;height:8px;border:2px solid #151e2a;border-radius:50%;background:#FFB458;box-shadow:0 0 0 1px #FFB458}
+body.night-mode .route-endpoint-stack #routeToPicker::before{background:#F36A78;box-shadow:0 0 0 1px #F36A78}
+body.night-mode .route-endpoint-stack .route-selected{color:#FFB458!important}
+body.night-mode .route-actions #getDirections{background:#F36A78!important;border-color:#F36A78!important;color:#211316!important}
+body.night-mode .route-actions #getDirections .gm-ui-icon{color:#211316!important}
+body.night-mode .route-actions #getDirections:hover{background:#ff8792!important;border-color:#ff8792!important}
+body.night-mode .route-actions #clearRoute{background:#202c3b!important;border-color:#526276!important;color:#e8eaed!important}
+body.night-mode .route-saved-details>summary{color:#f1f3f4!important}
+body.night-mode .route-saved-details>summary::marker{color:#F36A78!important}
+body.night-mode #labelPinHome{color:#f1f3f4!important}
+body.night-mode #labelPinHome>span:not(.gm-ui-icon){color:#f1f3f4!important}
+body.night-mode .gm-place-preview-actions button{background:#202c3b!important;color:#F36A78!important;border:1px solid #75414a!important}
+body.night-mode .route-drawer a,body.night-mode .guide-drawer a,body.night-mode .pin-detail-panel a,body.night-mode .map-credit-inline a{color:#F36A78!important}
+</style>
 <script id="getlost-night-mode-control">
 (()=>{
  const root=document.documentElement;
