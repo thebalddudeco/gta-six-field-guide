@@ -756,7 +756,13 @@ body.night-mode .map-rail .route-add-stop{background:#202c3b!important;border-co
  .map-rail .map-quick-filters{top:76px!important;left:84px!important;right:12px!important;width:auto!important;max-height:82px!important;display:flex!important;flex-wrap:wrap!important;align-content:flex-start!important;gap:5px!important;overflow:hidden!important;padding:2px!important}
  .map-rail .map-quick-chip{min-height:34px!important;padding:0 10px!important;font-size:12px!important;gap:6px!important}
  .map-rail .map-legend{top:var(--map-legend-top,72px)!important;right:auto!important;left:var(--map-legend-left,84px)!important;width:min(408px,calc(100vw - 108px))!important}
-}body:not(.map-wide-overview) #mapLegend{display:none!important}body.map-wide-overview .map-quick-filters{display:none!important}</style>
+}body:not(.map-wide-overview) #mapLegend{display:none!important}body.map-wide-overview .map-quick-filters{display:none!important}body.night-mode .route-pin-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:start!important;gap:8px!important}
+body.night-mode .route-pin-actions button{width:100%!important;min-width:0!important;min-height:66px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:5px!important;padding:0 2px!important;border:0!important;border-radius:10px!important;background:transparent!important;color:#e8eaed!important;text-align:center!important;line-height:1.2!important}
+body.night-mode .route-pin-actions button .gm-ui-icon{width:40px!important;height:40px!important;flex:none!important;display:grid!important;place-items:center!important;border:1px solid #75414a!important;border-radius:50%!important;background:#35232b!important;color:#F36A78!important;font-size:21px!important;line-height:1!important}
+body.night-mode .route-pin-actions button>span:not(.gm-ui-icon){display:block!important;width:100%!important;color:#e8eaed!important;font-size:12px!important;line-height:16px!important;text-align:center!important}
+body.night-mode .route-pin-actions button:hover .gm-ui-icon{background:#4a2a33!important;border-color:#F36A78!important}
+body.night-mode #labelPinHome{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:48px!important;padding:0 18px!important;border:1px solid #3b4859!important;border-radius:24px!important;background:#202c3b!important;color:#e8eaed!important;line-height:1.2!important}
+body.night-mode #labelPinHome .gm-ui-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#F36A78!important;font-size:21px!important;line-height:1!important}</style>
 <script id="getlost-night-mode-control">
 (()=>{
  const root=document.documentElement;
