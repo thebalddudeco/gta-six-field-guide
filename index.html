@@ -788,6 +788,11 @@ body:not(.night-mode) .route-endpoint-connector{display:none!important}
 body:not(.night-mode) .route-endpoint-stack .route-picker{position:relative!important;padding-left:30px!important}
 body:not(.night-mode) .route-endpoint-stack #routeFromPicker::before,body:not(.night-mode) .route-endpoint-stack #routeToPicker::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border:2px solid #fff;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #5f6368}
 body:not(.night-mode) .route-endpoint-stack #routeToPicker::before{box-shadow:0 0 0 1px #ea4335}
+
+/* Keep the home action icon and label on one shared vertical center line. */
+#labelPinHome{display:inline-flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important;line-height:1.2!important;vertical-align:middle!important}
+#labelPinHome .gm-ui-icon{display:inline-flex!important;flex:0 0 20px!important;width:20px!important;height:20px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;line-height:1!important;vertical-align:middle!important}
+#labelPinHome #pinHomeLabel{display:inline-flex!important;align-items:center!important;margin:0!important;padding:0!important;line-height:1.2!important}
 </style>
 <script id="getlost-night-mode-control">
 (()=>{
