@@ -793,6 +793,29 @@ body:not(.night-mode) .route-endpoint-stack #routeToPicker::before{box-shadow:0 
 #labelPinHome{display:inline-flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important;line-height:1.2!important;vertical-align:middle!important}
 #labelPinHome .gm-ui-icon{display:inline-flex!important;flex:0 0 20px!important;width:20px!important;height:20px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;line-height:1!important;vertical-align:middle!important}
 #labelPinHome #pinHomeLabel{display:inline-flex!important;align-items:center!important;margin:0!important;padding:0!important;line-height:1.2!important}
+
+/* Theme-independent location card geometry. Only colors change between themes. */
+.pin-detail-panel{padding:16px!important}
+.pin-detail-head{display:flex!important;align-items:flex-start!important;justify-content:space-between!important;gap:12px!important}
+.pin-detail-head .eyebrow{display:block!important;margin:0!important;font-size:10px!important;line-height:1.3!important;letter-spacing:.14em!important;text-transform:uppercase!important}
+.pin-detail-head h2{margin:5px 0 0!important;font-size:22px!important;line-height:1.2!important}
+.pin-detail-meta{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:wrap!important;margin:13px 0!important}
+.pin-detail-meta span{display:inline-flex!important;align-items:center!important;min-height:30px!important;padding:5px 8px!important;font-size:11px!important;line-height:1.2!important}
+.route-pin-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:start!important;gap:8px!important;margin:16px 0!important}
+.route-pin-actions button{width:100%!important;min-width:0!important;min-height:66px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:5px!important;padding:0 2px!important;border:0!important;border-radius:10px!important;background:transparent!important;text-align:center!important;line-height:1.2!important}
+.route-pin-actions button .gm-ui-icon{width:40px!important;height:40px!important;flex:0 0 40px!important;display:grid!important;place-items:center!important;border-radius:50%!important;font-size:21px!important;line-height:1!important}
+.route-pin-actions button>span:not(.gm-ui-icon){display:block!important;width:100%!important;font-size:12px!important;line-height:16px!important;text-align:center!important}
+#labelPinHome{display:inline-flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:48px!important;padding:0 18px!important;border-radius:24px!important;white-space:nowrap!important;line-height:1.2!important}
+#labelPinHome .gm-ui-icon{display:inline-flex!important;flex:0 0 20px!important;width:20px!important;height:20px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;font-size:21px!important;line-height:1!important}
+#labelPinHome #pinHomeLabel{display:inline-flex!important;align-items:center!important;margin:0!important;padding:0!important;line-height:1.2!important}
+.pin-detail-facts{display:grid!important;grid-template-columns:minmax(90px,.7fr) minmax(0,1.3fr)!important;gap:0!important;margin:12px 0!important}
+.pin-detail-facts dt,.pin-detail-facts dd{margin:0!important;padding:9px 4px!important;font-size:12px!important;line-height:1.35!important;overflow-wrap:anywhere!important}
+body:not(.night-mode) .pin-detail-facts{border-top-color:#dadce0!important}
+body:not(.night-mode) .pin-detail-facts dt,body:not(.night-mode) .pin-detail-facts dd{border-bottom-color:#dadce0!important}
+body:not(.night-mode) .pin-detail-facts dt{color:#5f6368!important}
+body:not(.night-mode) .pin-detail-facts dd{color:#202124!important}
+body:not(.night-mode) .pin-detail-description{color:#3c4043!important}
+body:not(.night-mode) .pin-detail-confidence{color:#5f6368!important}
 </style>
 <script id="getlost-night-mode-control">
 (()=>{
