@@ -827,6 +827,11 @@ body:not(.night-mode) .pin-detail-confidence{color:#5f6368!important}
 .map-quick-chip{box-sizing:border-box!important;height:40px!important;min-height:40px!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:0 14px!important;font-size:13px!important;line-height:20px!important}
 .map-quick-chip .gm-ui-icon{display:inline-flex!important;flex:0 0 20px!important;width:20px!important;height:20px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;font-size:20px!important;line-height:1!important}
 .map-quick-chip .gm-label{display:block!important;flex:0 0 auto!important;height:20px!important;margin:0!important;padding:0!important;line-height:20px!important;white-space:nowrap!important}
+/* Use the GTA coral hover accent; keep the pill label readable in either theme. */
+.map-rail .map-quick-chip:hover{background:#fff3f1!important;border-color:#F87572!important;color:#202124!important}
+.map-rail .map-quick-chip:hover .gm-ui-icon{color:#b53f4d!important}
+body.night-mode .map-rail .map-quick-chip:hover{background:#202c3b!important;border-color:#F36A78!important;color:#e8eaed!important}
+body.night-mode .map-rail .map-quick-chip:hover .gm-ui-icon{color:#F36A78!important}
 </style>
 <script id="getlost-night-mode-control">
 (()=>{
