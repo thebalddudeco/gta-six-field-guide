@@ -363,4 +363,25 @@
     "confidence": "GTA6 Life and community guides describe the event; GTA Jim supplies an area pin. Exact trigger remains reported, not guaranteed.",
     "last_checked": "2026-12-29",
     "source_urls": ["https://gta6-life.com/en/guides/gta-6-trunk-challenge-streamer/", "https://gtawiki.online/tips/camilo-the-trunk-streamer-in-ocean-beach", "https://gtajim.com/locations/place/random-event-692/"]
-  }]
+  },
+  {
+    "pin_id": "easter-egg-186",
+    "guide_title": "Gunther Griffin Paper Company: The Office sign",
+    "description": "Street-side Gunther Griffin Paper Company sign, a Dunder Mifflin parody reference from The Office.",
+    "area": "NW 8th Street, southern Crosstown, Vice City",
+    "region": "Vice City",
+    "trigger": "No chapter, time-of-day, or mission requirement is reported. Find the storefront from the sidewalk.",
+    "access": "On NW 8th Street before the bridge, a few steps east of the boarded-up Marbelle Hotel and beside Pizza Pete. Look above the glass-front entrance for the dark projecting sign; the door is reported locked.",
+    "reward": "Visual Easter egg only. No interior access or gameplay reward is reported.",
+    "mode_build": "Story Mode free roam; no platform or build requirement reported.",
+    "position_note": "The named-place pin is from the Open GTA 6 Map feed. Street and hotel landmarks are cross-checked, but this position has not been replayed in-game by us.",
+    "confidence": "Location and sign description corroborated by GTAtlas, GTA 6 Pocket, and GTA Playbook; not independently replayed here.",
+    "last_checked": "2027-01-02",
+    "source_urls": [
+      "https://gtatlas.app/p/gunther-griffin-paper-company",
+      "https://gta6pocket.com/en/easter-eggs/",
+      "https://gtaplaybook.com/gta6/answers/movie-references/",
+      "https://gta6-japan.com/en/discoveries/gunther-griffin-paper-company/"
+    ]
+  }
+]
